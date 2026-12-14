@@ -1,0 +1,13 @@
+cff-version: 1.0.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Mijsters
+    given-names: Yannick
+  - family-names: Farah
+    given-names: Juan Carlos
+title: "LNCO.ai Platform for Online Experimentation"
+version: 2.0.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25198575
+date-released: 2026-12-14
